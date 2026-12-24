@@ -27,7 +27,7 @@ For more details, please refer to the following paper:
 [Berry, S., Levinsohn, J., & Pakes, A. (1995). Automobile prices in market equilibrium. Econometrica: Journal of the Econometric Society, 841-890.](https://www.jstor.org/stable/2171802)
 
 ## 2. License
-The NYU NON-COMMERCIAL RESEARCH LICENSE is applied to EVQUARIUM (attached in the repository). Please contact [Joseph Chow](https://github.com/jc7373) (joseph.chow@nyu.edu) for commercial use.
+The NYU NON-COMMERCIAL RESEARCH LICENSE is applied to GLAM-Logit (attached in the repository). Please contact [Joseph Chow](https://github.com/jc7373) (joseph.chow@nyu.edu) for commercial use.
 
 For questions about the code, please contact: [Xiyuan Ren](https://github.com/xr2006) (xr2006@nyu.edu).
 
